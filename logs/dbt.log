@@ -1,0 +1,86 @@
+[0m17:10:33.846228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110105370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110198710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1101986e0>]}
+
+
+============================== 17:10:33.849701 | 68ce564f-9ff0-4ac0-9337-4a9d22219c53 ==============================
+[0m17:10:33.849701 [info ] [MainThread]: Running with dbt=1.11.11
+[0m17:10:33.850048 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'introspect': 'True', 'no_print': 'None', 'use_colors': 'True', 'quiet': 'False', 'use_experimental_parser': 'False', 'warn_error': 'None', 'version_check': 'True', 'write_json': 'True', 'fail_fast': 'False', 'static_parser': 'True', 'log_format': 'default', 'log_cache_events': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'profiles_dir': '/Users/muhammadabbas/.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'printer_width': '80', 'empty': 'None', 'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'invocation_command': 'dbt init netflix'}
+[0m17:10:33.862516 [debug] [MainThread]: Starter project path: /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/include/starter_project
+[0m17:10:33.867899 [info ] [MainThread]: 
+Your new dbt project "netflix" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:10:33.868137 [info ] [MainThread]: Setting up your profile.
+[0m17:10:41.123296 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m17:10:41.123636 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m17:10:41.123818 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m17:15:05.881046 [info ] [MainThread]: Profile netflix written to /Users/muhammadabbas/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m17:15:05.933125 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 272.12625, "process_in_blocks": "0", "process_kernel_time": 0.301751, "process_mem_max_rss": "199802880", "process_out_blocks": "0", "process_user_time": 1.141279}
+[0m17:15:05.938590 [debug] [MainThread]: Command `dbt init` succeeded at 17:15:05.938454 after 272.13 seconds
+[0m17:15:05.939353 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110788f80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x121ce4920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x12241b920>]}
+[0m17:15:05.939849 [debug] [MainThread]: Flushing usage events
+[0m17:15:35.952448 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:16:07.046643 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1065caa20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106c986e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106c98650>]}
+
+
+============================== 17:16:07.050820 | 8710de55-752d-4263-b513-5119155158e7 ==============================
+[0m17:16:07.050820 [info ] [MainThread]: Running with dbt=1.11.11
+[0m17:16:07.051184 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'log_path': 'logs', 'warn_error': 'None', 'quiet': 'False', 'static_parser': 'True', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'printer_width': '80', 'target_path': 'None', 'log_format': 'default', 'use_colors': 'True', 'no_print': 'None', 'introspect': 'True', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'fail_fast': 'False', 'write_json': 'True', 'debug': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'profiles_dir': '/Users/muhammadabbas/.dbt', 'empty': 'None', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True'}
+[0m17:16:07.064735 [info ] [MainThread]: dbt version: 1.11.11
+[0m17:16:07.065103 [info ] [MainThread]: python version: 3.12.9
+[0m17:16:07.065289 [info ] [MainThread]: python path: /Library/Frameworks/Python.framework/Versions/3.12/bin/python3.12
+[0m17:16:07.065444 [info ] [MainThread]: os info: macOS-26.3.1-arm64-arm-64bit
+[0m17:16:07.068374 [error] [MainThread]: Encountered an error:
+module 'dbt.adapters.postgres' has no attribute 'Plugin'
+[0m17:16:07.071341 [error] [MainThread]: Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/cli/requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/cli/main.py", line 425, in debug
+    results = task.run()
+              ^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/task/debug.py", line 114, in run
+    load_profile_status: SubtaskStatus = self._load_profile()
+                                         ^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/task/debug.py", line 205, in _load_profile
+    profile: Profile = Profile.render(
+                       ^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/config/profile.py", line 404, in render
+    return cls.from_raw_profiles(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/config/profile.py", line 370, in from_raw_profiles
+    return cls.from_raw_profile_info(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/config/profile.py", line 326, in from_raw_profile_info
+    credentials: Credentials = cls._credentials_from_profile(
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/config/profile.py", line 150, in _credentials_from_profile
+    cls = load_plugin(typename)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/adapters/factory.py", line 239, in load_plugin
+    return FACTORY.load_plugin(name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/dbt/adapters/factory.py", line 80, in load_plugin
+    plugin: AdapterPlugin = mod.Plugin
+                            ^^^^^^^^^^
+AttributeError: module 'dbt.adapters.postgres' has no attribute 'Plugin'
+
+[0m17:16:07.073958 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.072066456, "process_in_blocks": "0", "process_kernel_time": 0.171845, "process_mem_max_rss": "113311744", "process_out_blocks": "0", "process_user_time": 0.777831}
+[0m17:16:07.074273 [debug] [MainThread]: Command `dbt debug` failed at 17:16:07.074220 after 0.07 seconds
+[0m17:16:07.074592 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1065caa20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107c47ce0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1078619a0>]}
+[0m17:16:07.074811 [debug] [MainThread]: Flushing usage events
+[0m17:16:08.172239 [debug] [MainThread]: An error was encountered while trying to flush usage events
